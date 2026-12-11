@@ -9,7 +9,7 @@ Link: https://www.freecodecamp.org/learn/daily-coding-challenge/12-09
 from collections import Counter
 def most_frequent(arr):
     counts = Counter(arr)
-    print(counts)
+    return counts.most_common(1)[0][0]
 
 import os
 import sys

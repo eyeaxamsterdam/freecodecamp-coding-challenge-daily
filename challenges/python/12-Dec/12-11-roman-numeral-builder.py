@@ -37,7 +37,6 @@ def to_roman(num):
         while num >= value:
             num -= value
             roman += symbol
-    print('roman numerals',roman)
     return roman
 import os
 import sys
